@@ -1,3 +1,6 @@
+# Workbook
+Excel: [DAMG7245](https://docs.google.com/spreadsheets/d/1LPgNHcPghR_QwgYvljrVQ3MFMDrZvAbXeiJTCJH3RMY/edit?usp=sharing)
+
 # Metadata of dataset
 
 ## 01. Aircraft Registration 
