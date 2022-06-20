@@ -10,9 +10,9 @@ git clone https://github.com/piyush-an/DAMG7245_Assignment_01.git
 cd DAMG7245_Assignment_01
 ```
 
-3. Create a python virtual environment on the working directory
+3. Create a python virtual environment on the working directory, using python 3.9.x version
 ```bash
-python3 -m venv spyplane
+python3.9 -m venv spyplane
 ```
 
 4. Install all the packages
