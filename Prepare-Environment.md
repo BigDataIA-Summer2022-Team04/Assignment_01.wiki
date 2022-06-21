@@ -40,4 +40,4 @@ BQ_KEY_JSON = '/past/your/absolute/path/key.json'
 ```bash
 python API/type_aircraft.py
 ```
-9. For reference to user guide refer [link](https://northeastern-my.sharepoint.com/:w:/g/personal/anand_pi_northeastern_edu/EVCGEGn7zgBGgwLJU3g2alkBaIpql3JEt5ppk1MDg1f5yw?e=FJIRsV) 
+9. For reference to user guide refer [link](https://northeastern-my.sharepoint.com/:w:/g/personal/anand_pi_northeastern_edu/EVCGEGn7zgBGgwLJU3g2alkBaIpql3JEt5ppk1MDg1f5yw?e=FJIRsV) (access with northeastern account)
